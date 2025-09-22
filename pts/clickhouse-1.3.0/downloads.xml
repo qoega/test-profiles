@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!--Phoronix Test Suite v10.8.4-->
+<PhoronixTestSuite>
+  <Downloads>
+    <Package>
+      <URL>https://github.com/ClickHouse/ClickHouse/releases/download/v25.8.4.13-lts/clickhouse-common-static-25.8.4.13-amd64.tgz</URL>
+      <MD5>dd69fa42f8318991be97f30b45953996</MD5>
+      <SHA256>eb183089364eba0754de47fae4938f9338fcabcae777c7b63d2c726ccafd30c1</SHA256>
+      <FileName>clickhouse-common-static-25.8.4.13-amd64.tgz</FileName>
+      <FileSize>185601405</FileSize>
+      <ArchitectureSpecific>x86_64</ArchitectureSpecific>
+    </Package>
+    <Package>
+      <URL>https://github.com/ClickHouse/ClickHouse/releases/download/v25.8.4.13-lts/clickhouse-common-static-25.8.4.13-arm64.tgz</URL>
+      <MD5>67bdcfc90973647cefc06d08d1d49a39</MD5>
+      <SHA256>d65e83eccad9129ce62585c23c58693140015c92607f6ea3dcf77cb47acb691f</SHA256>
+      <FileName>clickhouse-common-static-25.8.4.13-arm64.tgz</FileName>
+      <FileSize>169760579</FileSize>
+      <ArchitectureSpecific>aarch64</ArchitectureSpecific>
+    </Package>
+    <Package>
+      <URL>https://datasets.clickhouse.com/hits_compatible/hits.tsv.gz</URL>
+      <MD5>de2f86030d1c86fd39d03468bd90a911</MD5>
+      <SHA256>bd500f777ef0eb55dc9d4f0eb245870351cc44a44d72a56395048d5c15f09fe2</SHA256>
+      <FileName>hits.tsv.gz</FileName>
+      <FileSize>16298506510</FileSize>
+    </Package>
+    <Package>
+      <URL>https://github.com/ClickHouse/ClickBench/archive/d9a1281ca7d2dd6c5144bd801a5ce493c0fe6fa0.zip</URL>
+      <MD5>c9e554e017403f399f3175258e12befa</MD5>
+      <SHA256>6ab8955c8fc0af8946f2b6d5dfdef708eafd89826e3ffa7204f664f256240238</SHA256>
+      <FileName>ClickBench-d9a1281ca7d2dd6c5144bd801a5ce493c0fe6fa0.zip</FileName>
+      <FileSize>627752</FileSize>
+    </Package>
+  </Downloads>
+</PhoronixTestSuite>
